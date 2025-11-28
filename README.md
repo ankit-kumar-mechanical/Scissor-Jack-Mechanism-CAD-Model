@@ -1,0 +1,1 @@
+# Scissor-Jack-Mechanism-CAD-Model
